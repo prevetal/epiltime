@@ -1,0 +1,502 @@
+@media print,
+(max-width: 1023px)
+{
+    /*------------------
+        Form elements
+    ------------------*/
+    .form
+    {
+        .columns
+        {
+            & > *
+            {
+                &.width1of4
+                {
+                    width: calc(50% - var(--form_columns_gap));
+                }
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Pagination
+    ----------------*/
+    .pagination
+    {
+        a
+        {
+            &.first,
+            &.prev,
+            &.next,
+            &.last
+            {
+                font-size: var(--font_size_xxl);
+                font-weight: 600;
+            }
+
+
+            span
+            {
+                display: none;
+            }
+
+
+            span + span
+            {
+                display: block;
+            }
+        }
+    }
+
+
+
+    /*--------------
+        BG block
+    --------------*/
+    .bg_block
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        .links
+        {
+            a
+            {
+                padding-inline: var(--inner_gap_xs);
+            }
+        }
+
+
+        .data
+        {
+            .cont
+            {
+                min-height: 100px;
+            }
+        }
+
+
+        .logo
+        {
+            width: 100px;
+        }
+
+
+        .location
+        {
+            br
+            {
+                display: none;
+            }
+        }
+
+
+        .slogan
+        {
+            display: none;
+        }
+
+
+        .contacts
+        {
+            width: calc(50% - 80px);
+        }
+    }
+
+
+
+    /*------------
+        Navbar
+    ------------*/
+    .navbar
+    {
+        .menu
+        {
+            display: grid;
+            overflow: auto;
+            gap: var(--block_padding_s);
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                scroll-snap-align: start;
+            }
+
+
+            .item
+            {
+                & > a
+                {
+                    min-height: 60px;
+                }
+            }
+        }
+    }
+
+
+
+    /*-------------
+        Persons
+    -------------*/
+    .persons
+    {
+        .person
+        {
+            .cont
+            {
+                gap: var(--block_padding);
+            }
+
+
+            .text_block
+            {
+                width: 100%;
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info
+    {
+        .row
+        {
+            gap: var(--outside_gap_s);
+        }
+
+
+        .data,
+        .feedback
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*----------------------
+        Equipment banner
+    ----------------------*/
+    .equipment_banner
+    {
+        .banner
+        {
+            min-height: 0;
+            padding-bottom: 0;
+
+
+            .data
+            {
+                width: 100%;
+            }
+
+
+            .image
+            {
+                position: relative;
+
+                width: 555px;
+                max-width: 100%;
+                margin-inline: auto;
+            }
+        }
+    }
+
+
+
+    /*--------------------------
+        Equipment advantages
+    --------------------------*/
+    .equipment_advantages
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*---------------------------
+        Equipment application
+    ---------------------------*/
+    .equipment_application
+    {
+        .row
+        {
+            gap: var(--block_padding);
+        }
+
+
+        .image
+        {
+            width: 480px;
+            margin-inline: auto;
+        }
+
+
+        .data
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*-----------
+        Files
+    -----------*/
+    .files
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*------------
+        Prices
+    ------------*/
+    .prices
+    {
+        .link
+        {
+            .icon
+            {
+                opacity: .75;
+            }
+        }
+    }
+
+
+
+    /*--------------
+        Services
+    --------------*/
+    .services
+    {
+        .service
+        {
+            .image
+            {
+                width: 100%;
+                height: 300px;
+
+                aspect-ratio: auto;
+            }
+
+
+            .data
+            {
+                order: 3;
+
+                width: 100%;
+                padding-inline: var(--inner_gap_l);
+
+
+                .sub
+                {
+                    --items_per_line: 2;
+                }
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Service info
+    ------------------*/
+    .service_info
+    {
+        .gallery
+        {
+            .grid_row
+            {
+                --items_per_line: 3;
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        Service sub
+    -----------------*/
+    .service_sub
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*-----------------
+        Order block
+    -----------------*/
+    .order_block
+    {
+        .form
+        {
+            width: 100%;
+            max-width: 100%;
+        }
+    }
+
+
+
+    /*--------------------
+        Our advantages
+    --------------------*/
+    .our_advantages
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+    }
+
+
+
+    /*-------------------
+        Service order
+    -------------------*/
+    .service_order
+    {
+        padding-block: var(--outside_gap_s) 9vw;
+    }
+
+
+
+    /*---------------------
+        Equipment block
+    ---------------------*/
+    .equipment_block
+    {
+        .row
+        {
+            gap: var(--inner_gap);
+        }
+
+
+        .image
+        {
+            width: 480px;
+            margin-inline: auto;
+        }
+
+
+        .data
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        padding-bottom: 0;
+
+
+        .text_block,
+        .title
+        {
+            width: 100%;
+        }
+
+
+        .person
+        {
+            position: relative;
+            right: 0;
+
+            margin-inline: auto;
+            margin-top: var(--block_padding);
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+
+
+        .copyright
+        {
+            width: 100%;
+
+            text-align: center;
+        }
+    }
+}

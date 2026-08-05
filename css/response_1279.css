@@ -1,0 +1,267 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+    }
+
+
+
+    /*--------------
+        BG block
+    --------------*/
+    .bg_block
+    {
+        .grid_row
+        {
+            --gap_x: var(--block_padding_s);
+            --gap_y: var(--outside_gap_s);
+        }
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        .slogan
+        {
+            width: 140px;
+        }
+    }
+
+
+
+    /*------------
+        Navbar
+    ------------*/
+    .navbar
+    {
+        .menu
+        {
+            .item
+            {
+                & > a
+                {
+                    padding-inline: var(--inner_gap_xs);
+                }
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        Person info
+    -----------------*/
+    .person_info
+    {
+        .photo
+        {
+            width: 292px;
+        }
+
+
+        .data
+        {
+            width: calc(100% - 292px - var(--block_padding));
+        }
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info
+    {
+        .data
+        {
+            width: 300px;
+        }
+
+
+        .feedback
+        {
+            width: calc(100% - 300px - var(--block_padding));
+        }
+    }
+
+
+
+    /*----------------------
+        Equipment banner
+    ----------------------*/
+    .equipment_banner
+    {
+        .banner
+        {
+            min-height: 454px;
+            padding: var(--outside_gap_s);
+
+
+            .data
+            {
+                width: 368px;
+            }
+
+
+            .image
+            {
+                width: 472px;
+            }
+        }
+    }
+
+
+
+    /*---------------------------
+        Equipment application
+    ---------------------------*/
+    .equipment_application
+    {
+        .image
+        {
+            width: 292px;
+        }
+
+
+        .data
+        {
+            width: calc(100% - 292px - var(--outside_gap_s));
+        }
+    }
+
+
+
+    /*-----------
+        Files
+    -----------*/
+    .files
+    {
+        .grid_row
+        {
+            --items_per_line: 3;
+        }
+    }
+
+
+
+    /*-------------------
+        Photo gallery
+    -------------------*/
+    .photo_gallery
+    {
+        .swiper
+        {
+            &:not(.swiper-initialized)
+            {
+                .swiper-wrapper
+                {
+                    gap: var(--spaceBetween-768);
+                }
+
+
+                .swiper-slide
+                {
+                    width: calc(100% / var(--slidesPerView-768) - var(--spaceBetween-768));
+                }
+            }
+        }
+    }
+
+
+
+    /*--------------
+        Services
+    --------------*/
+    .services
+    {
+        .service
+        {
+            .data
+            {
+                .sub
+                {
+                    --items_per_line: 1;
+                }
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Service info
+    ------------------*/
+    .service_info
+    {
+        .gallery
+        {
+            .grid_row
+            {
+                --items_per_line: 4;
+            }
+        }
+    }
+
+
+
+    /*-----------------
+        Order block
+    -----------------*/
+    .order_block
+    {
+        .row
+        {
+            gap: var(--outside_gap_s);
+        }
+    }
+
+
+
+    /*---------------------
+        Equipment block
+    ---------------------*/
+    .equipment_block
+    {
+        .image
+        {
+            width: 360px;
+        }
+
+
+        .data
+        {
+            width: calc(100% - 360px - var(--block_padding));
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        .person
+        {
+            right: calc(var(--cont_padding_double) * -1);
+
+            margin-right: 0;
+
+
+            .info
+            {
+                right: calc(var(--cont_padding_double) + var(--cont_padding));
+            }
+        }
+    }
+}
